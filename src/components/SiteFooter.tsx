@@ -23,7 +23,9 @@ export function SiteFooter() {
               {site.legal.address}
             </address>
           ) : (
-            <Placeholder tone="dark">Legal entity, registration number and address to be provided.</Placeholder>
+            <p className={styles.legal}>
+                   Company Registration: Public Energy Solutions Ltd was incorporated under company number 17649952
+            </p>
           )}
         </div>
         <nav aria-label="Footer">

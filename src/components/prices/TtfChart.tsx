@@ -96,8 +96,9 @@ export function TtfChart() {
   const { unit, source, issues, illustrative } = state;
   const notice = illustrative ? (
     <p className={styles.illustrative} role="note">
-      <strong>Illustrative data:</strong> the TTF figures below are mock values used to demonstrate the chart. They are
-      not real market prices and must not be used for any decision.
+      <strong>Settlement Price Data</strong> : although the figures below were collected by our analyst are are considered,
+      to the best of our knowledge, representative of the market value; they must not be used for a commercial decision
+      without a discussion with P. E. S
     </p>
   ) : null;
 

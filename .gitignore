@@ -40,3 +40,8 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 !.env.example
+.idea/
+my_key.txt
+public-energy-solutions.bundle
+src/app/gas-prices/nbp.csv
+src/app/gas-prices/ttf2.csv

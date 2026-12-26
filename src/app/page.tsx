@@ -55,10 +55,13 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/*
       <section className="section container" aria-labelledby="clients-title">
         <h2 id="clients-title">Clients and references</h2>
         <Placeholder>Client references and testimonials will be added once approved by PES and the clients concerned.</Placeholder>
       </section>
+       */}
+
     </>
   );
 }
